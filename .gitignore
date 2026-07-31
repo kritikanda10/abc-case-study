@@ -1,0 +1,22 @@
+.DS_Store
+Thumbs.db
+
+# Editor and OS metadata
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependency and build output folders
+node_modules/
+dist/
+build/
+.cache/
+.parcel-cache/
+.vite/
+
+# Logs and local environment files
+*.log
+.env
+.env.*
+
